@@ -1,0 +1,11 @@
+// Bootswatch component styles for the Lumen (light) and Slate (dark) themes.
+// $theme is set by the vendored bootswatch variables of each theme.
+
+@import "bootswatch-lumen-rules";
+@import "bootswatch-slate-rules";
+
+@if $theme == "lumen" {
+  @include hotdoc-bootswatch-lumen-rules;
+} @else if $theme == "slate" {
+  @include hotdoc-bootswatch-slate-rules;
+}
